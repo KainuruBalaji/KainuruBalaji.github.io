@@ -1,55 +1,32 @@
 1:"$Sreact.fragment"
-3:"/_next/static/chunks/3qfy96eoyh-ek.js"
-4:I[39756,["$3"],"default"]
-5:I[37457,["$3"],"default"]
-10:"ViewportBoundary"
-11:I[97367,["$3"],"$10"]
-12:"MetadataBoundary"
-13:I[97367,["$3"],"$12"]
-14:"$Sreact.suspense"
-:HL["/_next/static/chunks/0mplupmu8vx72.css","style"]
-2:["$","style",null,{"dangerouslySetInnerHTML":{"__html":"\nhtml [data-loader]{display:none!important}\nhtml #journey{height:auto!important}\nhtml #journey>div{position:relative!important;height:100svh;min-height:560px}\nhtml #journey>div::before{content:\"\";position:absolute;inset:0;pointer-events:none;\n  background:\n    radial-gradient(circle at 72% 42%, rgba(92,242,255,.22), transparent 18%),\n    radial-gradient(circle at 70% 45%, rgba(47,139,255,.35), transparent 38%),\n    radial-gradient(circle at 20% 90%, rgba(47,139,255,.12), transparent 40%);}\nhtml [data-caption]:not([data-caption=\"hero\"]){display:none!important}\nhtml [data-caption=\"hero\"]{opacity:1!important;visibility:visible!important;transform:none!important;filter:none!important}\nhtml [data-skip-intro],html [data-progress-rail],html [data-scroll-hint]{display:none!important}\nhtml [data-reveal]{opacity:1!important;visibility:visible!important;transform:none!important}\n"}}]
-7:X
-a:X
-a:C
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$Lc","$Ld"]}]}]],null,"$Le"]}],"p":"$@f","v":null,"s":"$7"}}]]
-8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0mplupmu8vx72.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","className":"T19VSG_variable _8Li5zG_variable antialiased","children":[["$","head",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"\nhtml[data-static] [data-loader]{display:none!important}\nhtml[data-static] #journey{height:auto!important}\nhtml[data-static] #journey>div{position:relative!important;height:100svh;min-height:560px}\nhtml[data-static] #journey>div::before{content:\"\";position:absolute;inset:0;pointer-events:none;\n  background:\n    radial-gradient(circle at 72% 42%, rgba(92,242,255,.22), transparent 18%),\n    radial-gradient(circle at 70% 45%, rgba(47,139,255,.35), transparent 38%),\n    radial-gradient(circle at 20% 90%, rgba(47,139,255,.12), transparent 40%);}\nhtml[data-static] [data-caption]:not([data-caption=\"hero\"]){display:none!important}\nhtml[data-static] [data-caption=\"hero\"]{opacity:1!important;visibility:visible!important;transform:none!important;filter:none!important}\nhtml[data-static] [data-skip-intro],html[data-static] [data-progress-rail],html[data-static] [data-scroll-hint]{display:none!important}\nhtml[data-static] [data-reveal]{opacity:1!important;visibility:visible!important;transform:none!important}\n"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Kainuru Balaji\",\"url\":\"https://kainurubalaji.github.io\",\"image\":\"https://kainurubalaji.github.io/images/balaji.jpg\",\"jobTitle\":\"AI Intern\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Tech Mahindra\"},\"alumniOf\":{\"@type\":\"CollegeOrUniversity\",\"name\":\"IIIT Sri City\"},\"email\":\"mailto:kainurubalaji@gmail.com\",\"sameAs\":[\"https://github.com/KainuruBalaji\",\"https://www.linkedin.com/in/kainuru-balaji-b57b15267\"],\"knowsAbout\":[\"Languages & Core CS\",\"AI & Machine Learning\",\"Generative AI & LLMs\",\"Cybersecurity\",\"Distributed Systems\",\"Tools & Data\"]}"}}]]}],["$","body",null,{"className":"bg-void text-ink","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#020307"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kainuru Balaji — AI Engineer · Neural Knowledge Portfolio"}],"$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}],null]}],"$L2c"]}],"p":"$@2d","v":null,"s":"$7"}},"a":"$@2e","u":"$@2f","b":"82Y5_CCMtdnVarQt9wPqv"}
-30:I[97367,["$3"],"OutletBoundary"]
-32:I[27201,["$3"],"IconMark"]
-c:["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}]
-d:["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]
-e:["$","$L30",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
-15:["$","meta","1",{"name":"description","content":"Computer Science undergraduate at IIIT Sri City and AI Intern at Tech Mahindra. Generative AI, machine learning and security — explored as an interactive 3D map of a mind."}]
-16:["$","meta","2",{"name":"application-name","content":"Neural Knowledge Portfolio"}]
-17:["$","link","3",{"rel":"author","href":"https://github.com/KainuruBalaji"}]
-18:["$","meta","4",{"name":"author","content":"Kainuru Balaji"}]
-19:["$","meta","5",{"name":"keywords","content":"Kainuru Balaji,AI Engineer,Machine Learning,Generative AI,Cybersecurity,Portfolio,IIIT Sri City,Python,Java,C,Machine Learning,Deep Learning,Reinforcement Learning,Generative AI,RAG,LangChain,CompTIA PenTest+,Vulnerability Assessment,Threat Modeling,Distributed Systems,Federated Learning,FedAvg,Git,GitHub,Docker"}]
-1a:["$","meta","6",{"name":"creator","content":"Kainuru Balaji"}]
-1b:["$","meta","7",{"name":"robots","content":"index, follow"}]
-1c:["$","link","8",{"rel":"canonical","href":"https://kainurubalaji.github.io/"}]
-1d:["$","meta","9",{"property":"og:title","content":"Kainuru Balaji — AI Engineer · Neural Knowledge Portfolio"}]
-1e:["$","meta","10",{"property":"og:description","content":"Computer Science undergraduate at IIIT Sri City and AI Intern at Tech Mahindra. Generative AI, machine learning and security — explored as an interactive 3D map of a mind."}]
-1f:["$","meta","11",{"property":"og:url","content":"https://kainurubalaji.github.io/"}]
-20:["$","meta","12",{"property":"og:site_name","content":"Neural Knowledge Portfolio"}]
-21:["$","meta","13",{"property":"og:image","content":"https://kainurubalaji.github.io/og.png"}]
-22:["$","meta","14",{"property":"og:image:width","content":"1200"}]
-23:["$","meta","15",{"property":"og:image:height","content":"630"}]
-24:["$","meta","16",{"property":"og:image:alt","content":"Kainuru Balaji — Neural Knowledge Portfolio"}]
-25:["$","meta","17",{"property":"og:type","content":"profile"}]
-26:["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}]
-27:["$","meta","19",{"name":"twitter:title","content":"Kainuru Balaji — AI Engineer · Neural Knowledge Portfolio"}]
-28:["$","meta","20",{"name":"twitter:description","content":"Computer Science undergraduate at IIIT Sri City and AI Intern at Tech Mahindra. Generative AI, machine learning and security — explored as an interactive 3D map of a mind."}]
-29:["$","meta","21",{"name":"twitter:image","content":"https://kainurubalaji.github.io/og.png"}]
-2a:["$","link","22",{"rel":"icon","href":"/icon.svg?icon.1a_dc13pflobk.svg","sizes":"any","type":"image/svg+xml"}]
-2b:["$","$L32","23",{}]
-2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
-7:300
-31:null
-2f:true
-7:C
-2e:0
-9:"$undefined"
-6:"$undefined"
-2d:"$undefined"
-f:"$undefined"
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+:HL["/_next/static/chunks/3279qa60bzxv0.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3279qa60bzxv0.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","className":"FKVbRG_variable _2JiRea_variable","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Kainuru Balaji\",\"url\":\"https://kainurubalaji.github.io\",\"image\":\"https://kainurubalaji.github.io/images/balaji.jpg\",\"jobTitle\":\"AI engineer\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Tech Mahindra\"},\"alumniOf\":{\"@type\":\"CollegeOrUniversity\",\"name\":\"IIIT Sri City\"},\"email\":\"mailto:kainurubalaji@gmail.com\",\"sameAs\":[\"https://github.com/KainuruBalaji\",\"https://www.linkedin.com/in/kainuru-balaji-b57b15267\"]}"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3f2ee"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kainuru Balaji, AI engineer"}],["$","meta","1",{"name":"description","content":"I build AI that checks its own work: code agents that test themselves, and security models that explain their decisions. AI Intern at Tech Mahindra, B.Tech CSE at IIIT Sri City."}],["$","link","2",{"rel":"author","href":"https://github.com/KainuruBalaji"}],["$","meta","3",{"name":"author","content":"Kainuru Balaji"}],["$","meta","4",{"name":"creator","content":"Kainuru Balaji"}],["$","meta","5",{"name":"robots","content":"index, follow"}],["$","link","6",{"rel":"canonical","href":"https://kainurubalaji.github.io/"}],["$","meta","7",{"property":"og:title","content":"Kainuru Balaji, AI engineer"}],["$","meta","8",{"property":"og:description","content":"I build AI that checks its own work: code agents that test themselves, and security models that explain their decisions. AI Intern at Tech Mahindra, B.Tech CSE at IIIT Sri City."}],["$","meta","9",{"property":"og:url","content":"https://kainurubalaji.github.io/"}],["$","meta","10",{"property":"og:site_name","content":"Kainuru Balaji"}],["$","meta","11",{"property":"og:image","content":"https://kainurubalaji.github.io/og.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Kainuru Balaji, AI engineer"}],["$","meta","15",{"property":"og:type","content":"profile"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Kainuru Balaji, AI engineer"}],"$L13","$L14","$L15","$L16"]}]}],null]}],"$L17"]}],"p":"$@18","v":null,"s":"$6"}},"a":"$@19","u":"$@1a","b":"NA89AUlSMWzkNd1mRU_lT"}
+1b:I[27201,["$2"],"IconMark"]
+d:null
+13:["$","meta","18",{"name":"twitter:description","content":"I build AI that checks its own work: code agents that test themselves, and security models that explain their decisions. AI Intern at Tech Mahindra, B.Tech CSE at IIIT Sri City."}]
+14:["$","meta","19",{"name":"twitter:image","content":"https://kainurubalaji.github.io/og.png"}]
+15:["$","link","20",{"rel":"icon","href":"/icon.svg?icon.28q-lbcyi53-2.svg","sizes":"any","type":"image/svg+xml"}]
+16:["$","$L1b","21",{}]
+17:["$","meta",null,{"name":"next-size-adjust","content":""}]
+6:300
+1a:true
+6:C
+19:0
+8:"$undefined"
+5:"$undefined"
+18:"$undefined"
+e:"$undefined"
